@@ -1,0 +1,73 @@
+{
+	"985501587": [
+		"OverrideMap",
+		"RemoveMap",
+		"LoadMap",
+		"ModPanel",
+		"InfJump",
+		"ConsoleAccess",
+		"ShutdownAccess"
+	],
+	"373393919": [
+		"ModPanel",
+		"OverrideMap",
+		"RemoveMap",
+		"LoadMap",
+		"InfJump",
+		"ConsoleAccess",
+		"ShutdownAccess"
+	],
+	"990520851": [
+		"ModPanel",
+		"OverrideMap",
+		"RemoveMap",
+		"LoadMap",
+		"InfJump",
+		"ConsoleAccess",
+		"ShutdownAccess"
+	],
+	"349068036": [
+		"ModPanel",
+		"OverrideMap",
+		"RemoveMap",
+		"LoadMap",
+		"InfJump",
+		"ConsoleAccess",
+		"ShutdownAccess"
+	],
+	"679393075": [
+		"ModPanel"
+	],
+	"1989680707": [
+		"ModPanel",
+		"ConsoleAccess",
+		"ShutdownAccess"
+	],
+	"5715348125": [
+		"ModPanel"
+	],
+	"469005441": [
+		"ModPanel"
+	],
+	"8843789801": [
+		"ModPanel"
+	],
+	"450367998": [
+		"ModPanel",
+		"OverrideMap",
+		"RemoveMap",
+		"LoadMap",
+		"InfJump",
+		"ConsoleAccess",
+		"ShutdownAccess"
+	],
+	"534335561": [
+		"ModPanel"
+	],
+	"1041398087": [
+		"ModPanel"
+	],
+	"481184024": [
+		"ModPanel"
+	]
+}
